@@ -98,7 +98,7 @@
 
 <p align="center">
  <img
-    src="https://github-readme-stats-five-nu-37.vercel.app/api/top-langs/?username=Alotrpyco&layout=compact&theme=algolia&langs_count=10&hide_border=true"
+    src="https://github-readme-stats-sgfj.vercel.app/api/top-langs?username=Alotrpyco&layout=compact&theme=algolia&langs_count=20"
     height="240px"
     alt="Top Languages"
 />
