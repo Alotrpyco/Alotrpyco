@@ -190,7 +190,7 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats-five-nu-37.vercel.app/api?username=Alotrpyco&show_icons=true&theme=algolia&hide_border=true"
+    src="https://github-readme-stats-sgfj.vercel.app/api?username=Alotrpyco&show_icons=true&theme=algolia&hide_border=true"
     alt="GitHub Stats"
   />
 </p>
